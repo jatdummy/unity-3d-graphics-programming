@@ -136,3 +136,7 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# 구매 / 외부 에셋 (Imports 폴더 전체)
+/[Aa]ssets/[Ii]mports/
+/[Aa]ssets/[Ii]mports.meta
