@@ -70,8 +70,7 @@ public class PlayerMover2D : MonoBehaviour
 
     private void Jump()
     {
-        Vector2 velocity = _rigidbody.linearVelocity;
-        velocity.y = _jumpSpeed;
+        Vector2 velocity = _rigidbody.linearVelocity;        velocity.y = _jumpSpeed;
         _rigidbody.linearVelocity = velocity;
     }
 
